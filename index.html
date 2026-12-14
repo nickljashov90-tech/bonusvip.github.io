@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>1win — Bônus de Boas-Vindas</title>
+  <style>
+    :root {
+      --bg: #0b1023;
+      --bg2: #141b3a;
+      --accent: #2f7bff;
+      --accent2: #00d26a;
+      --gold: #ffc531;
+      --text: #ffffff;
+      --muted: #9aa4c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #1d2b6b 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 6%;
+    }
+    .logo { font-size: 30px; font-weight: 900; letter-spacing: -1px; }
+    .logo span { color: var(--accent); }
+    .nav-btns { display: flex; gap: 10px; }
+
+    .btn {
+      display: inline-block; border: none; cursor: pointer;
+      padding: 12px 24px; border-radius: 12px;
+      font-weight: 700; font-size: 15px; transition: transform .15s, box-shadow .15s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-ghost { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); }
+    .btn-blue { background: var(--accent); box-shadow: 0 6px 20px rgba(47,123,255,.4); }
+    .btn-green {
+      background: linear-gradient(90deg, var(--accent2), #00b85c);
+      box-shadow: 0 8px 30px rgba(0,210,106,.45);
+      font-size: 20px; padding: 18px 44px; border-radius: 16px;
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%,100% { box-shadow: 0 0 0 0 rgba(0,210,106,.55); }
+      50% { box-shadow: 0 0 0 16px rgba(0,210,106,0); }
+    }
+
+    .hero { text-align: center; padding: 50px 6% 30px; }
+    .badge {
+      display: inline-block; background: rgba(255,197,49,.12); color: var(--gold);
+      border: 1px solid rgba(255,197,49,.35); padding: 6px 16px;
+      border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.05; font-weight: 900; }
+    .hero h1 .big {
+      display: block; font-size: clamp(56px, 11vw, 120px);
+      background: linear-gradient(90deg, var(--gold), #ff8a00);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { color: var(--muted); margin: 16px 0 32px; font-size: 18px; }
+
+    .timer { display: flex; justify-content: center; gap: 10px; margin-top: 28px; }
+    .timer div {
+      background: var(--bg2); border-radius: 12px; padding: 10px 14px; min-width: 64px;
+    }
+    .timer b { display: block; font-size: 26px; }
+    .timer small { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+
+    .promo {
+      display: inline-block; margin-top: 26px; padding: 12px 18px;
+      border: 2px dashed var(--gold); border-radius: 14px; background: rgba(255,197,49,.06);
+    }
+    .promo small { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+    .promo-row { display: flex; align-items: center; gap: 14px; margin-top: 6px; }
+    .promo-row b { font-size: 24px; color: var(--gold); letter-spacing: 1px; }
+    .promo-row .btn { padding: 8px 16px; font-size: 13px; }
+
+    .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px; padding: 40px 6%; max-width: 1100px; margin: 0 auto;
+    }
+    .card {
+      background: linear-gradient(160deg, var(--bg2), #0f1530);
+      border: 1px solid rgba(255,255,255,.07); border-radius: 18px;
+      padding: 26px 20px; text-align: center; transition: transform .2s, border-color .2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .card .ico { font-size: 40px; }
+    .card h3 { margin: 10px 0 14px; font-size: 18px; }
+
+    .steps {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 14px;
+      padding: 10px 6% 40px;
+    }
+    .step {
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(255,255,255,.05); padding: 12px 18px; border-radius: 12px;
+    }
+    .step span {
+      width: 30px; height: 30px; border-radius: 50%; background: var(--accent);
+      display: grid; place-items: center; font-weight: 800;
+    }
+
+    .final { text-align: center; padding: 30px 6% 50px; }
+    .final h2 { font-size: clamp(26px, 4vw, 40px); margin-bottom: 22px; }
+
+    footer {
+      text-align: center; color: var(--muted); font-size: 12px;
+      padding: 20px 6% 30px; border-top: 1px solid rgba(255,255,255,.06);
+    }
+    .age {
+      display: inline-block; border: 2px solid var(--muted); border-radius: 50%;
+      width: 34px; height: 34px; line-height: 30px; font-weight: 800; margin-bottom: 8px;
+    }
+
+    @media (max-width: 520px) {
+      .nav-btns .btn-ghost { display: none; }
+      .btn-green { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">1<span>win</span></div>
+    <div class="nav-btns">
+      <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-ghost">Entrar</a>
+      <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-blue">Cadastrar</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="badge">🔥 OFERTA POR TEMPO LIMITADO</div>
+    <h1>Bônus de boas-vindas<span class="big">500%</span></h1>
+    <p>Nos seus primeiros 4 depósitos</p>
+    <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-green">PEGAR MEU BÔNUS</a>
+
+    <div class="promo">
+      <small>Código promocional</small>
+      <div class="promo-row">
+        <b id="promo-code">1w_14790</b>
+      </div>
+    </div>
+
+    <div class="timer" id="timer">
+      <div><b id="h">23</b><small>horas</small></div>
+      <div><b id="m">59</b><small>min</small></div>
+      <div><b id="s">59</b><small>seg</small></div>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <div class="ico">⚽</div>
+      <h3>Apostas Esportivas</h3>
+      <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-blue">Apostar</a>
+    </div>
+    <div class="card">
+      <div class="ico">🎰</div>
+      <h3>Cassino</h3>
+      <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-blue">Jogar</a>
+    </div>
+    <div class="card">
+      <div class="ico">✈️</div>
+      <h3>Aviator</h3>
+      <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-blue">Decolar</a>
+    </div>
+    <div class="card">
+      <div class="ico">🃏</div>
+      <h3>Cassino ao Vivo</h3>
+      <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-blue">Entrar</a>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="step"><span>1</span> Cadastre-se</div>
+    <div class="step"><span>2</span> Faça o depósito via PIX</div>
+    <div class="step"><span>3</span> Receba o bônus</div>
+  </section>
+
+  <section class="final">
+    <h2>Seu bônus está esperando 🎁</h2>
+    <a href="https://r1jvui.life/?open=register&p=lg81" class="btn btn-green">RESGATAR AGORA</a>
+  </section>
+
+  <footer>
+    <div class="age">18+</div>
+    <p>Jogue com responsabilidade. Apostas envolvem riscos financeiros.</p>
+    <p>Página demonstrativa para fins de pesquisa acadêmica.</p>
+  </footer>
+
+</body>
+</html>
